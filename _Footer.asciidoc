@@ -1,19 +1,11 @@
-Sources:
+General Presentations:
 
-. https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[_How to write Memory Efficient Code (Chris Bailey, IBM 2013)_]
-. https://www.youtube.com/watch?v=OYpTn0nWKR4&t=235s[_10,000 Java performance tips over 15 years? (Jack Shirazi 2015)_]
-. https://www.udemy.com/java-memory-management/[_Java Memory Management_ (Matt Greencroft, Udemy 2018)]
-. https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[_Java in Depth (Dheeru Mundluru, Udemy 2019)_]
-. https://www.udemy.com/course/java-9-performance-optimization-and-modularization/[_Java 9 Performance Optimization and Modularization_] https://www.udemy.com/user/packtpublishing/[(packt, Udemy) 2017]
-. https://www.udemy.com/course/master-jmeter-from-basics-performance-load-api-testing/[_Master JMeter from Basics_ (Vaibhav Singhal, Udemy 2018)]
-. https://www.udemy.com/learn-jmeter-from-scratch-performance-load-testing-tool/[_Learn JMeter from Scratch_ (Rahul Shetty, Udemy 2019)]
+. https://www.udemy.com/java-the-complete-java-developer-course/[Java Programming Masterclass] https://www.udemy.com/java-the-complete-java-developer-course/#instructor-1[(Tim Buchalka, Udemy)] 2019
 
-must watch:
 
-* https://www.youtube.com/watch?v=wgQBz2Ldhvk[_Java Performance Puzzlers (Douglas Hawkins)_]
-* https://www.youtube.com/watch?v=8wHx31mvSLY&t=1220s[_JVM Performance Tuning at Twitter (Attila Szegedi, Hungary)_]
-* https://www.youtube.com/watch?v=a-U0so9FfqQ [_JVM Mechanics (Douglas Hawkins)_]
-* https://www.youtube.com/watch?v=ZBJ0u9MaKtM[_https://www.youtube.com/watch?v=ZBJ0u9MaKtM_]
-* https://www.youtube.com/watch?v=UnaNQgzw4zY[_Garbage collection in Java, with Animation and discussion of G1 GC_]
 
-* [_ a _]
+
+Functional Programming:
+
+. https://www.udemy.com/course/functional-programming-with-streams-in-java-9/[_Functional Programming with Streams in Java 9_] https://www.udemy.com/user/packtpublishing/[(packt, Udemy)] 2017
+
