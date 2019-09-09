@@ -7,9 +7,13 @@
 * <<#lambda-expressions>>
 * <<#streams>>
 
-= Functional Interfaces
+toc::[]
 
-= Lambda Expressions
+== Functional Interfaces
+
+== Lambda Expressions
+
+=== Implementing `Runnable` with a lambda 
 
 Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
 
@@ -28,5 +32,32 @@ Lambda expressions are a compact syntax to implementing Functional Interfaces. T
  Thread t = new Thread(() -> System.out.println("An implicit Runnable without braces!"));
 ----
 
+=== Syntax of a lambda expression
 
-= Streams
+.The syntax of a lambda expression:
+[source,java]
+----
+ FunctionalInterface myImplementation = (Arg) -> {codeblock; return returnvalue};
+----
+
+* *FunctionalInterface:* The context helps the compiler to infer the type of the interface.
+* *myImplementation:* The lambda can be assigned to an instance, it might also be part of a return-statement or an argument of a method or a consturctor.
+* *instance:* The Argument List .
+
+ helps the compiler to infer the type of the interface.
+ 
+
+//        parameters:
+//
+//        (int a, int b)
+//        (a)
+//        ()
+//        a
+//
+//         body:
+
+//        {block}
+//        expr
+
+
+== Streams
