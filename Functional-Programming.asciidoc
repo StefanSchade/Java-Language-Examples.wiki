@@ -13,4 +13,20 @@
 
 Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
 
+.The `run()` method can be implemented without even mentioning it, as Functional Interfaces have only one abstract method 
+[source,java]
+----
+  Runnable r = () -> {
+            System.out.println("A compact runnable");
+        };
+    Thread t = new Thread(r);
+----
+
+.The interface `Runnable` does not need to be specified, it is inferrable from the context i.e. the constructor signature: `Thread(Runnable r)`. The braces can be omitted since there is only one statement in the body of the lambda.
+[source,java]
+----
+ Thread t = new Thread(() -> System.out.println("An implicit Runnable without braces!"));
+----
+
+
 = Streams
