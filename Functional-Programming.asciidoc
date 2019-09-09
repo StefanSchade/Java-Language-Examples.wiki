@@ -3,11 +3,30 @@
 
 = Table of Contents
 
+* <<#foundations>>
 * <<#functional-interfaces>>
 * <<#lambda-expressions>>
 * <<#streams>>
 
 toc::[]
+
+== Foundations
+
+* Principle of Functional Programing is, not use traditional loops
+
+* Lambda-Calculus
+** developed in 1935 by Alonzo Church, one of the fathers of computers
+** first 'programming language'
+** very abstract mathematical language
+** main objects are functions in the mathematical sense
+** input -> output (always the same), function is stateless, aka purety,
+**  absence of side effects, referential transparency, Pure functions
+*** => no state => no variables
+*** => no memory, no assignments, no loops
+
+* How can we program without loops -> Example
+
+
 
 == Functional Interfaces
 
