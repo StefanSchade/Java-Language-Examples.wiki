@@ -1,18 +1,13 @@
 :sectnums:
 :sectlinks:
 
+= Table of Contents
 
-
-= TOC
-
-
-toc::[]
-
-
+* <<#functional-interfaces>>
+* <<#lambda-expressions>>
+* <<#streams>>
 
 = Functional Interfaces
-
-==
 
 = Lambda Expressions
 
