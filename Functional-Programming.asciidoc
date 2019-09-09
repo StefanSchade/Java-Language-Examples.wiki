@@ -1,9 +1,21 @@
 :sectnums:
+:sectlinks:
+
+
+
+= TOC
+
+
 toc::[]
+
 
 
 = Functional Interfaces
 
+==
+
 = Lambda Expressions
+
+Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
 
 = Streams
