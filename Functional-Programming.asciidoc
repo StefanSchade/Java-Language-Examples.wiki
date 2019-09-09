@@ -13,8 +13,19 @@ toc::[]
 == Foundations
 
 * Principle of Functional Programing is, not use traditional loops
+* -> Benefits in parallel computing
+* whole program of a functional language is a composition of functions
+//  - composition instead of communication f(g(a), h(b), g(c))
+//  - stateless functions g and h can be evaluated in any order
+//  - even in parallel
+//  - communication ONLY through return values
+//  - no race conditions, synchronisation etc.
+//
+//  much simpler than mutithreading
 
-* Lambda-Calculus
+== Other Functional Programming Languages
+
+=== Lambda-Calculus
 ** developed in 1935 by Alonzo Church, one of the fathers of computers
 ** first 'programming language'
 ** very abstract mathematical language
@@ -26,6 +37,16 @@ toc::[]
 
 * How can we program without loops -> Example
 
+=== Lisp (1958) 
+
+2nd proper programming language after Fortran
+modern derivative languages: Scheme and Closjure (2007, runns on JVM)
+
+=== Haskell
+
+=== ML - MetaLanguage (1973) 
+
+modern family member F# (Microsoft .NET, multi-paradigm i.e. not just functional, also imperative features)
 
 
 == Functional Interfaces
