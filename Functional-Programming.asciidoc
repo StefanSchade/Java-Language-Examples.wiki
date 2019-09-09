@@ -1,1 +1,9 @@
-Welcome to the Java-Language-Examples wiki!
+:sectnums:
+toc::[]
+
+
+= Functional Interfaces
+
+= Lambda Expressions
+
+= Streams
